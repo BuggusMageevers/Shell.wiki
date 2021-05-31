@@ -14,7 +14,7 @@
 |	Makefile.in		|	config.log		|	lib/				|	[siglist.h](siglist)	|
 |	NEWS			|	config.status		|	[list.c](list)			|	[signames.h](signames)	|
 |	NOTES			|	configure		|	list.o				|	stamp-h			|
-|	POSIX			|	configure.ac		|	[locale.c](list)		|	[stringlib.c](stringlib)|
+|	POSIX			|	configure.ac		|	[locale.c](locale)		|	[stringlib.c](stringlib)|
 |	RBASH			|	configure.in		|	locale.o			|	stringlib.o		|
 |	README			|	conftypes.h		|	[lsignames.h](lsignames)	|	[subst.c](subst)	|
 |	Y2K			|	[copy_cmd.c](copy_cmd)	|	m4/				|	[subst.h](subst)	|
