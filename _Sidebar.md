@@ -1,2 +1,2 @@
-[Shell](shell)
-[BASH](Bash)
+* [Shell](shell)
+* [BASH](Bash)
