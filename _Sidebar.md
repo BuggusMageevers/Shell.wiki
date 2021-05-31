@@ -1,5 +1,4 @@
-[Home](Home)
-__
+- [Home](Home)
 - [Shell](shell)
 - [BASH](Bash)
   - [builtins](builtins)
