@@ -1,3 +1,3 @@
-[Shell](shell)
-[BASH](Bash)
-[ZSH](ZSH)
+[Shell](shell) \n
+[BASH](Bash) \n
+[ZSH](ZSH) \n
