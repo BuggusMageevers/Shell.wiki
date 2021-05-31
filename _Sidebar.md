@@ -1,4 +1,4 @@
-### [Shell](shell)
-### [BASH](Bash)
+- [Shell](shell)
+- [BASH](Bash)
  - [builtins](builtins)
-### [ZSH](ZSH)
+- [ZSH](ZSH)
