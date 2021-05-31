@@ -1,3 +1,3 @@
 * [Shell](shell)
 * [BASH](Bash)
-  * [alias](alias)
+* [ZSH](ZSH)
