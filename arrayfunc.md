@@ -1,1 +1,0 @@
-arrayfunc.c/.h
